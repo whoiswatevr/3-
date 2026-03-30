@@ -1,0 +1,10 @@
+{
+  "name": "Zhak Notes Application",
+  "short_name": "Notes",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4285f4",
+  "description": "Приложение для заметок с поддержкой офлайн режима",
+  "orientation": "portrait"
+}
